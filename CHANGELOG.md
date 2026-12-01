@@ -40,4 +40,5 @@ Future maintenance releases may include improvements to:
 - Error handling
 - Performance
 
-Detailed release information will be published when updates become available.
+Detailed releaseinfos here: https://github.com/AsDiMedia/AI-Chat-2026/releases
+
